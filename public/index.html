@@ -1,0 +1,174 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <title>Homeland Grant Access</title>
+    <meta
+      name="description"
+      content="Apply for Homeland Grant updates with secure contact-only signup notifications."
+    >
+    <link rel="stylesheet" href="/styles.css">
+  </head>
+  <body>
+    <main class="page-shell">
+      <section class="hero" aria-labelledby="hero-title">
+        <canvas id="grant-map" class="hero-canvas" aria-hidden="true"></canvas>
+        <div class="hero-overlay"></div>
+
+        <nav class="nav" aria-label="Main navigation">
+          <a class="brand" href="/">
+            <span class="brand-mark" aria-hidden="true">HG</span>
+            <span>Homeland Grant</span>
+          </a>
+          <a class="nav-link" href="#signup">Apply</a>
+        </nav>
+
+        <div class="hero-content">
+          <p class="eyebrow">Grant readiness portal</p>
+          <h1 id="hero-title">Homeland Grant Access</h1>
+          <p class="hero-copy">
+            Register for financial assistance designed to support qualified individuals, families, and business owners with practical funding needs.
+          </p>
+          <a class="primary-action" href="#signup">Start Signup</a>
+        </div>
+      </section>
+
+      <section class="grant-carousel-section" aria-labelledby="grant-options-title">
+        <div class="carousel-heading">
+          <p class="eyebrow">Grant support categories</p>
+          <h2 id="grant-options-title">Choose the support that fits your next step</h2>
+        </div>
+
+        <div class="grant-carousel" aria-roledescription="carousel" aria-label="Grant support details">
+          <div class="carousel-track" id="grant-carousel-track">
+            <article class="grant-slide is-active" aria-label="Business grant details">
+              <span class="grant-kicker">Business</span>
+              <h3>Start or grow a business</h3>
+              <p>
+                Request startup support for business registration, equipment, supplies, marketing, inventory, workspace needs, or early operating costs.
+              </p>
+              <ul>
+                <li>Small business launch expenses</li>
+                <li>Tools, inventory, and equipment</li>
+                <li>Expansion support for active businesses</li>
+              </ul>
+            </article>
+
+            <article class="grant-slide" aria-label="Relief grant details" aria-hidden="true">
+              <span class="grant-kicker">Relief</span>
+              <h3>Debt and bill relief funds</h3>
+              <p>
+                Apply for financial relief that can help with overdue bills, household expenses, utility balances, medical costs, or debt pressure.
+              </p>
+              <ul>
+                <li>Utility, phone, and household bills</li>
+                <li>Debt relief and urgent expenses</li>
+                <li>Short-term support during hardship</li>
+              </ul>
+            </article>
+
+            <article class="grant-slide" aria-label="Future grant details" aria-hidden="true">
+              <span class="grant-kicker">Future</span>
+              <h3>Education, vehicle, and mortgage support</h3>
+              <p>
+                Funding may support tuition, training, books, reliable transportation, car purchase assistance, mortgage needs, or housing stability.
+              </p>
+              <ul>
+                <li>Education and career training funds</li>
+                <li>Car purchase and transportation support</li>
+                <li>Mortgage and housing assistance</li>
+              </ul>
+            </article>
+          </div>
+
+          <div class="carousel-controls" aria-label="Grant carousel controls">
+            <button class="carousel-button" type="button" id="grant-prev" aria-label="Show previous grant category">Previous</button>
+            <div class="carousel-dots" role="tablist" aria-label="Grant categories">
+              <button class="carousel-dot is-active" type="button" role="tab" aria-selected="true" aria-label="Show business grant details"></button>
+              <button class="carousel-dot" type="button" role="tab" aria-selected="false" aria-label="Show relief grant details"></button>
+              <button class="carousel-dot" type="button" role="tab" aria-selected="false" aria-label="Show future grant details"></button>
+            </div>
+            <button class="carousel-button" type="button" id="grant-next" aria-label="Show next grant category">Next</button>
+          </div>
+        </div>
+      </section>
+
+      <section id="signup" class="signup-section" aria-labelledby="signup-title">
+        <div class="signup-copy">
+          <p class="eyebrow">Secure contact intake</p>
+          <h2 id="signup-title">Create your signup profile</h2>
+          <p>
+            The Homeland Grant program helps applicants request funds for starting a business, debt and bill relief, education costs, car purchase support, and mortgage assistance.
+          </p>
+          <ul class="assurance-list" aria-label="Submission assurances">
+            <li>Business startup and expansion funding</li>
+            <li>Debt relief and bill assistance funds</li>
+            <li>Education funds for tuition, training, and supplies</li>
+            <li>Car purchase assistance for reliable transportation</li>
+            <li>Mortgage grant support for housing needs</li>
+          </ul>
+        </div>
+
+        <form class="signup-form" id="signup-form" autocomplete="on">
+          <label>
+            <span>Username</span>
+            <input
+              name="username"
+              type="text"
+              placeholder="Your username"
+              autocomplete="username"
+              minlength="2"
+              maxlength="80"
+              required
+            >
+          </label>
+
+          <label>
+            <span>Email</span>
+            <input
+              name="email"
+              type="email"
+              placeholder="you@example.com"
+              autocomplete="email"
+              maxlength="120"
+              required
+            >
+          </label>
+
+          <label>
+            <span>Phone number</span>
+            <input
+              name="phone"
+              type="tel"
+              placeholder="+1 555 019 2048"
+              autocomplete="tel"
+              maxlength="40"
+              required
+            >
+          </label>
+
+          <label>
+            <span>Password</span>
+            <input
+              name="password"
+              type="password"
+              placeholder="Create a password"
+              autocomplete="new-password"
+              minlength="8"
+              required
+            >
+          </label>
+
+          <button type="submit" id="submit-button">
+            <span>Submit</span>
+          </button>
+
+          <p class="form-status" id="form-status" role="status" aria-live="polite"></p>
+        </form>
+      </section>
+    </main>
+
+    <script src="/app.js"></script>
+  </body>
+</html>
